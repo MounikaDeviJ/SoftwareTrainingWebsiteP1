@@ -3,11 +3,41 @@
 <head>
   <meta charset="UTF-8">
   <title>About Us | SoftTech Institute</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="about.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
 </head>
-<body>
+<div>
+<div class="top-bar">
+  <div class="top-center">Software Training Institute Website</div>
 
+  <div class="top-right">
+  <div class="help-menu">
+  <button class="help-btn" id="helpToggle">?</button>
+
+  <div class="help-dropdown" id="helpDropdown">
+    <a href="#">Help Center</a>
+    <a href="#">YouTube videos</a>
+    <a href="#">Release notes</a>
+    <a href="#">Legal summary</a>
+    <a href="#">Report abuse</a>
+    <div class="divider"></div>
+    <a href="#">Change language…</a>
+  </div>
+</div>
+    <button class="top-btn outline">Sign up with email</button>
+<button class="top-btn google">
+  <span class="google-icon">
+    <svg width="16" height="16" viewBox="0 0 48 48">
+      <path fill="#EA4335" d="M24 9.5c3.54 0 6.72 1.22 9.22 3.22l6.9-6.9C35.9 2.34 30.4 0 24 0 14.62 0 6.6 5.38 2.7 13.22l8.04 6.24C12.74 13.36 17.9 9.5 24 9.5z"/>
+      <path fill="#4285F4" d="M46.1 24.5c0-1.54-.14-3.02-.4-4.46H24v8.44h12.44c-.54 2.86-2.14 5.28-4.58 6.9l7.04 5.46C43.12 36.94 46.1 31.2 46.1 24.5z"/>
+      <path fill="#FBBC05" d="M10.74 28.46c-.48-1.42-.76-2.94-.76-4.46s.28-3.04.76-4.46L2.7 13.22C.98 16.62 0 20.26 0 24s.98 7.38 2.7 10.78l8.04-6.32z"/>
+      <path fill="#34A853" d="M24 48c6.4 0 11.8-2.12 15.74-5.76l-7.04-5.46c-1.96 1.32-4.48 2.1-8.7 2.1-6.1 0-11.26-3.86-13.26-9.14l-8.04 6.32C6.6 42.62 14.62 48 24 48z"/>
+    </svg>
+  </span>
+  Continue with Google
+</button>
+  </div>
+</div>
 <!-- ===== Navbar (reuse your existing navbar) ===== -->
 <header class="navbar">
   <div class="nav-left">
@@ -15,12 +45,12 @@
     <span class="brand-name">SoftTech Institute</span>
   </div>
 
-  <nav class="nav-links">
-    <a href="index.html" id="homeBtn">Home</a>
-    <a href="programs.html" id="programsBtn">Programs</a>
-    <a href="blog.html" id="blogBtn">Blog</a>
-    <a href="about.html" id="abouteBtn" class="active">About Us</a>
-    <a href="contact.html" id="contactBtn">Contact Us</a>
+   <nav class="nav-links">
+    <a href="../index.html" id="homeBtn">Home</a>
+    <a href="./programs.html" id="programsBtn">Programs</a>
+    <a href="./blog.html" id="blogBtn">Blog</a>
+    <a href="./about.html" id="aboutBtn">About Us</a>
+    <a href="./contact.html" id="contactBtn" class="active">Contact Us</a>
   </nav>
 </header>
 <!-- ===== ABOUT HERO SECTION ===== -->
@@ -34,7 +64,7 @@
     </p>
 
     <div class="story-section">
-      <h3>Our Story</h3>
+      <h2>Our Story</h2>
 
       <p>
         SoftTech Institute was founded in 2021 with a simple yet powerful vision:
@@ -60,30 +90,30 @@
   </div>
 
   <div class="about-hero-image">
-    <img src="images/chip.jpg" alt="SoftTech Institute">
+    <img src="../images/chip.jpg" alt="SoftTech Institute">
   </div>
 
 </section>
 <!-- ===== Learning Environment ===== -->
 <section class="about-section">
-  <h2>Our Learning Environment</h2>
+  <h1>Our Learning Environment</h1>
   <p class="subtitle">State-of-the-art facilities designed for optimal learning</p>
 
   <div class="env-grid">
     <div class="env-card">
-      <img src="images/classroom.jpg" alt="Interactive Classrooms">
+      <img src="../images/classroom.jpg" alt="Interactive Classrooms">
       <h4>Interactive Classrooms</h4>
       <p>Modern classrooms equipped with latest technology for hands-on learning</p>
     </div>
 
     <div class="env-card">
-      <img src="images/workspace.jpg" alt="Collaborative Spaces">
+      <img src="../images/workspace.jpg" alt="Collaborative Spaces">
       <h4>Collaborative Spaces</h4>
       <p>Open workspaces for team projects and peer-to-peer learning</p>
     </div>
 
     <div class="env-card">
-      <img src="images/conference.jpg" alt="Conference Rooms">
+      <img src="../images/conference.jpg" alt="Conference Rooms">
       <h4>Conference Rooms</h4>
       <p>Professional presentation spaces for seminars and industry talks</p>
     </div>
@@ -117,9 +147,9 @@
 
 <!-- ===== Achievements ===== -->
 <section class="achievements">
-  <h2>Our Achievements</h2>
+  <h1>Our Achievements</h1>
   <p class="subtitle">Numbers that reflect our commitment to excellence</p>
-  <div class="stats-grid">
+  <div class="stats-grids">
 <div class="stat-box">
       <ion-icon name="people-outline"></ion-icon>
       <h3>500+</h3>
@@ -160,7 +190,7 @@
 
 <!-- ===== Values ===== -->
 <section class="values">
-  <h2>Our Values</h2>
+  <h1>Our Values</h1>
   <p class="subtitle">The principles that guide everything we do</p>
 
   <div class="values-grid">
@@ -197,28 +227,28 @@
 
   <div class="team-grid">
     <div class="team-card">
-      <img src="images/team1.jpg">
+      <img src="../images/team1.jpg">
       <h4>Dr. Rajesh Kumar</h4>
       <p>Founder & CEO</p>
       <P>15+ Years in Software Engineering</P>
     </div>
 
     <div class="team-card">
-      <img src="images/team2.jpg">
+      <img src="../images/team2.jpg">
       <h4>Sarah Johnson</h4>
       <p>Head of Curriculum</p>
       <P>12+ Years in Tech Education</P>
     </div>
 
     <div class="team-card">
-      <img src="images/team3.jpg">
+      <img src="../images/team3.jpg">
       <h4>Michael Chen</h4>
       <p>Senior Mobile Instructor</p>
       <P>10+ Years in Mobile Development</P>
     </div>
 
     <div class="team-card">
-      <img src="images/team4.jpg">
+      <img src="../images/team4.jpg">
       <h4>Priya Sharma</h4>
       <p>Backend Development Lead</p>
       <P>8+ Years in Backend Systems</P>
@@ -228,11 +258,11 @@
 
 <!-- ===== CTA ===== -->
 <section class="about-cta">
-  <h2>Join Our Success Story</h2>
-  <p>Take the first step towards your future with expert guidance.</p>
+  <h1>Join Our Success Story</h1>
+  <p>Ready to transform your career with expert guidance and industry-relevant skills? Take the first step towards your tech future.</p>
 
   <div class="cta-buttons">
-    <a href="programs.html" class="btn-primary">Explore Courses</a>
+    <a href="./programs.html" class="btn-primary">Explore Courses</a>
     <a href="#" class="btn-outline">Schedule Consultation</a>
   </div>
 </section>
@@ -315,6 +345,7 @@
   </div>
 
   <!-- Bottom -->
+   <div class="footer-bottom">
    <div class="icons">
     Follow Us
     <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
@@ -330,7 +361,8 @@
     </div>
   </div>
 </footer>
-<script src="main.js"></script>
+</div>
+<script src="../assets/main.js"></script>
   <!-- Ionicons -->
 <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
 <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
